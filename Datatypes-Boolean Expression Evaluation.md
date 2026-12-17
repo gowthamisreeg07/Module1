@@ -26,6 +26,6 @@ print("c:", c)
 print("d:", d)
 
 ## Output
-<img width="450" height="367" alt="528251916-3dcae650-d02d-4748-9974-2cf79a29db51" src="https://github.com/user-attachments/assets/ac435dc5-074a-4de7-9f15-552027438075" />
+<img width="1052" height="598" alt="image" src="https://github.com/user-attachments/assets/1b4e6285-6e15-4c61-bb7f-426b57feacde" />
 
 ## Result

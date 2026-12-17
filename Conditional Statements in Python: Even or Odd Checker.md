@@ -19,7 +19,8 @@ else:
     print("ODD")
 ```
 ## Output
-![Output](output/Question-1.png)
+<img width="1048" height="457" alt="image" src="https://github.com/user-attachments/assets/392679bf-7145-4468-8047-78cac2d01213" />
+
 
 ## Result
 The program has been executed successfully.
